@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahindra Thar Roxx</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.bigcontainer{
+    max-width:1200px;
+    margin:auto;
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#d32f2f;
+}
+
+.main{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.hero{
+    background:#e5e5e5;
+    border-radius:20px;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:clamp(32px,6vw,64px);
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#555;
+    line-height:1.6;
+}
+
+.bottom{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:20px;
+}
+
+.card{
+    height:250px;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.right-image{
+    height:650px;
+}
+
+.right-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+@media(max-width:768px){
+    .main{
+        grid-template-columns:1fr;
+    }
+
+    .bottom{
+        grid-template-columns:1fr;
+    }
+
+    .right-image{
+        height:400px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="bigcontainer">
+
+    <header>
+        <div class="logo">
+            <img src="download.png" alt="Logo">
+            <h2>CAR</h2>
+        </div>
+
+        <nav>
+            <a href="#">Price</a>
+            <a href="#">Model</a>
+            <a href="#">Color</a>
+            <a href="#">Sale</a>
+        </nav>
+    </header>
+
+    <div class="main">
+
+        <div>
+            <div class="hero">
+                <h1>Mahindra Thar Roxx</h1>
+
+                <p>
+                    The Mahindra Thar is highly celebrated for its bold road
+                    presence and off-road capability. Buyers can choose between
+                    the 3-door Thar for rugged adventures or the more practical
+                    5-door Thar Roxx, which offers greater comfort, additional
+                    boot space, and premium features like a panoramic sunroof.
+                </p>
+            </div>
+
+            <div class="bottom">
+                <div class="card">
+                    <img src="thar.png" alt="Thar Image 1">
+                </div>
+
+                <div class="card">
+                    <img src="images (1).jfif" alt="Thar Image 2">
+                </div>
+            </div>
+        </div>
+
+        <div class="right-image">
+            <img src="thaar.png" alt="Mahindra Thar Roxx">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
